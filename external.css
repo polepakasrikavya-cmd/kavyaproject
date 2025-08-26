@@ -1,0 +1,26 @@
+/* External CSS file */
+
+section {
+  background-color: #ffffff;
+  font-size: 18px;
+  line-height: 1.6;
+  transition: background-color 0.3s ease;
+}
+
+section:hover {
+  background-color: #e6f7ff;
+}
+
+a {
+  color: #0066cc;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+h2 {
+  font-family: 'Georgia', serif;
+  font-size: 28px;
+  text-transform: uppercase;
+}
